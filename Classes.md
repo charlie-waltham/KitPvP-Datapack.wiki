@@ -24,7 +24,7 @@ Currently, there are 20 normal classes and 4 special classes for use in specific
 * [Earthbender](https://github.com/Up-Level/KitPvP-Datapack/wiki/Earthbender)
 
 ## Special Classes
-* Juggernaut
-* VIP
-* Primary Infected
-* Infected
+* [Juggernaut](https://github.com/Up-Level/KitPvP-Datapack/wiki/Juggernaut-(Class))
+* [VIP](https://github.com/Up-Level/KitPvP-Datapack/wiki/VIP-(Class))
+* [Primary Infected](https://github.com/Up-Level/KitPvP-Datapack/wiki/Primary-Infected)
+* [Infected](https://github.com/Up-Level/KitPvP-Datapack/wiki/Infected-(Class))
