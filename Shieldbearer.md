@@ -9,6 +9,7 @@
 
 ### Weapons
 * Iron Sword
+* Shield
 
 ### Extra Details
 * Internal ID: 6
