@@ -20,7 +20,6 @@
 * [Rocketeer](https://github.com/Up-Level/KitPvP-Datapack/wiki/Rocketeer)
 * [Pirate](https://github.com/Up-Level/KitPvP-Datapack/wiki/Pirate)
 * [Earthbender](https://github.com/Up-Level/KitPvP-Datapack/wiki/Earthbender)
-
 * [Juggernaut](https://github.com/Up-Level/KitPvP-Datapack/wiki/Juggernaut-(Class))
 * [VIP](https://github.com/Up-Level/KitPvP-Datapack/wiki/VIP-(Class))
 * [Primary Infected](https://github.com/Up-Level/KitPvP-Datapack/wiki/Primary-Infected)
