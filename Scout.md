@@ -11,7 +11,7 @@
 * Bow
 
 ### Effects
-* Speed 1
+* +20% Speed
 * Jump Boost 2
 
 ### Extra Details
