@@ -3,7 +3,7 @@
 ### Armour
 * Leather Hat
 * Leather Tunic
-* Leather Boots
+* Leather Boots (2 extra levels of feather falling than default)
 * Total: 5 armour points
 
 ### Weapons
@@ -13,3 +13,6 @@
 ### Effects
 * Speed 1
 * Jump Boost 2
+
+### Extra Details
+* Internal ID: 2
