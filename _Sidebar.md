@@ -1,0 +1,1 @@
+https://github.com/Up-Level/KitPvP-Datapack/wiki/Scout
