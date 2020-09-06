@@ -1,4 +1,7 @@
 ### [Home](https://github.com/Up-Level/KitPvP-Datapack/wiki)
+
+***
+
 ### [Classes](https://github.com/Up-Level/KitPvP-Datapack/wiki/Classes)
 * [Scout](https://github.com/Up-Level/KitPvP-Datapack/wiki/Scout)
 * [Bow Space](https://github.com/Up-Level/KitPvP-Datapack/wiki/Bow-Space)
@@ -24,6 +27,8 @@
 * [VIP](https://github.com/Up-Level/KitPvP-Datapack/wiki/VIP-(Class))
 * [Primary Infected](https://github.com/Up-Level/KitPvP-Datapack/wiki/Primary-Infected)
 * [Infected](https://github.com/Up-Level/KitPvP-Datapack/wiki/Infected-(Class))
+
+***
 
 ### [Maps](https://github.com/Up-Level/KitPvP-Datapack/wiki/Maps)
 * [Four Corners](https://github.com/Up-Level/KitPvP-Datapack/wiki/Four-Corners)
