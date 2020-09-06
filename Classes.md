@@ -1,4 +1,4 @@
-Currently, there are 20 normal classes and 4 special classes for use in specific gamemodes.
+Currently, there are 18 normal classes and 4 special classes for use in specific gamemodes.
 
 ## Main Classes
 
