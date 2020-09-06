@@ -7,9 +7,8 @@
 * Total: 6 armour points
 
 ### Weapons
-* Crossbow
+* Crossbow (Piercing 4 Enchantment)
 * Blindness-inflicting Arrow
 
 ### Extra Details
 * Internal ID: 10
-* This is currently one of the worst classes and will be buffed in the future.
