@@ -9,16 +9,12 @@
 * Iron Sword
 
 ### Effects
-**Killstreak 1+**
-* Resistance 1
-* +20% Speed
-
-**Killstreak 2+**
-* Strength 1
-* Jump Boost 2
-
-**Killstreak 3+**
-* Resistance 2
+**The number before each effect is how much of a killstreak is required to unlock that effect.**
+* (1+) +20% Speed
+* (2+) Resistance 1
+* (3+) Jump Boost 2
+* (4+) Strength 1
+* (5+) Resistance 2
 
 ### Extra Details
 * Internal ID: 12
