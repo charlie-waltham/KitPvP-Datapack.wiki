@@ -2,7 +2,7 @@
 
 ### Armour
 * Leather Hat
-* Leather Tunic
+* Chainmail Chestplate
 * Leather Trousers
 * Chainmail Boots
 * Total: 7 armour points
