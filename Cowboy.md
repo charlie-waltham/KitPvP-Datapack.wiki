@@ -5,7 +5,7 @@
 * Chainmail Chestplate
 * Leather Trousers
 * Chainmail Boots
-* Total: 7 armour points
+* Total: 11 armour points
 
 ### Weapons and Abilities
 * Iron Sword
